@@ -9,14 +9,18 @@ The printed circuit board is as close to the size of a LEGO® minifigure as coul
 # Design
 The board features the beautiful 1980’s spaceman outline, the iconic and LED back-lit rocket swooshing around a planet, as well as a reference to Emmet’s badge from The LEGO® Movie.  As much of the original LEGO minifigure shape has been replicated and kept in the PCB design, but some limitations to manufacturing required some compromises.
 
-#Designs and Instructions
-##Mini SAM M4
+# Designs and Instructions
+## Mini SAM M4
 Latest Design
-[Eagle Board](https://github.com/bwshockley/Mini-SAM-D51/blob/master/MINI_SAM_D51_r017_b001.brd)
-[Eagle Schematic](https://github.com/bwshockley/Mini-SAM-D51/blob/master/MINI_SAM_D51_r017_b001.sch)
-[PDF Schematic](https://github.com/bwshockley/Mini-SAM-D51/blob/master/MINI_SAM_D51_r017_b001.pdf)
-[BOM](https://github.com/bwshockley/Mini-SAM-D51/blob/master/BOM/Mini_SAM_D51_r017)
+* [Eagle Board](https://github.com/bwshockley/Mini-SAM-D51/blob/master/MINI_SAM_D51_r017_b001.brd)
+* [Eagle Schematic](https://github.com/bwshockley/Mini-SAM-D51/blob/master/MINI_SAM_D51_r017_b001.sch)
+* [PDF Schematic](https://github.com/bwshockley/Mini-SAM-D51/blob/master/MINI_SAM_D51_r017_b001.pdf)
+* [BOM](https://github.com/bwshockley/Mini-SAM-D51/blob/master/BOM/Mini_SAM_D51_r017)
+* [CircuitPython Board Files](https://github.com/adafruit/circuitpython/tree/master/ports/atmel-samd/boards/mini_sam_m4)
 
+## Mini SAM M0
+Latest Design
+[Details on this page.](https://github.com/bwshockley/Minifigure-SAMD21E/tree/master/board/2017/01)
 
-#Notes
+# Notes
 This is project is very much actively being worked and updated.  Unless specifically posted to the wiki, assume some of the latest files have not been fully tested.
