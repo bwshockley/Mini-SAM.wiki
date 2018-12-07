@@ -1,3 +1,4 @@
+![Drawing of Mini SAM M4](https://github.com/bwshockley/Mini-SAM-D51/blob/master/docs/Complete.png)
 # Overview
 The Mini SAM D51 is part of a family of LEGO® minifigure sized development boards, [one designed with the Atmel® | SAM D21E ARM® Cortex®-M0+ microcontroller](https://github.com/bwshockley/Minifigure-SAMD21E) and this one with the Atmel® | SAM D51G ARM® Cortex®-M4 microcontroller.
 
